@@ -153,6 +153,12 @@
   "SSC - Latest Updates": [],
   "UGC NET UPDATES": [
     {
+      "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261201655219007.pdf",
+      "title": "Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC-NET December 2026-reg.",
+      "date": "",
+      "id": "5d4781ec5d7a"
+    },
+    {
       "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/20261127999504939.pdf",
       "title": "Opportunity for candidates allotted an Examination City outside their four preferences to select another Examination City – UGC-NET December 2026 – reg.",
       "date": "",
@@ -175,12 +181,6 @@
       "title": "Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026",
       "date": "",
       "id": "3d7329a46a99"
-    },
-    {
-      "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/202611011602362868.pdf",
-      "title": "Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg.",
-      "date": "",
-      "id": "5f11ac41dc76"
     }
   ],
   "ALL INDIA BAR EXAMINATION": [
@@ -199,34 +199,34 @@
   ],
   "NTA UPDATES": [
     {
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
-      "title": "1 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
+      "title": "1 Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg. Read More",
       "date": "",
-      "id": "b093a8a3ea93"
+      "id": "c5f548d0f804"
+    },
+    {
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf",
+      "title": "2 Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC-NET December 2026-reg. Read More",
+      "date": "",
+      "id": "ddba58f85bf3"
+    },
+    {
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
+      "title": "3 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More",
+      "date": "",
+      "id": "dd8bbc6def2d"
     },
     {
       "link": "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf",
-      "title": "2 Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More",
+      "title": "4 Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More",
       "date": "",
-      "id": "3cbb08704320"
+      "id": "65bde7b30af3"
     },
     {
       "link": "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf",
-      "title": "3 Inviting Online Applications for Empanelment of Invigilators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More",
+      "title": "5 Inviting Online Applications for Empanelment of Invigilators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More",
       "date": "",
-      "id": "2a27980a320a"
-    },
-    {
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf",
-      "title": "4 Inviting Online Applications for Empanelment of City Coordinators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More",
-      "date": "",
-      "id": "6847d85835b4"
-    },
-    {
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
-      "title": "5 Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg. Read More",
-      "date": "",
-      "id": "9b3bcbeac932"
+      "id": "5e9d3b5dafe6"
     }
   ],
   "FMS UPDATES": [],
