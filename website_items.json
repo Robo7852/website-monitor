@@ -153,6 +153,12 @@
   "SSC - Latest Updates": [],
   "UGC NET UPDATES": [
     {
+      "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261218737116778.pdf",
+      "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+      "date": "",
+      "id": "3e884b65d728"
+    },
+    {
       "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261209658877311.pdf",
       "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.",
       "date": "",
@@ -175,12 +181,6 @@
       "title": "Opportunity for candidates allotted an Examination City outside their four preferences to select another Examination City – UGC-NET December 2026 – reg.",
       "date": "",
       "id": "4173abe017cb"
-    },
-    {
-      "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/20261125928720756.pdf",
-      "title": "Advance Intimation of Examination City for UGC-NET December 2026 – reg.",
-      "date": "",
-      "id": "befaf1ba6027"
     }
   ],
   "ALL INDIA BAR EXAMINATION": [
@@ -199,34 +199,34 @@
   ],
   "NTA UPDATES": [
     {
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
-      "title": "1 Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg. Read More",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+      "title": "1 Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg. Read More",
       "date": "",
-      "id": "221f92248394"
+      "id": "2fddc18ae2e8"
+    },
+    {
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+      "title": "2 Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg. Read More",
+      "date": "",
+      "id": "e928cdc73869"
     },
     {
       "link": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
-      "title": "2 Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026. Read More",
+      "title": "3 Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026. Read More",
       "date": "",
-      "id": "316f5fb809f0"
+      "id": "fbdf1e8c82be"
     },
     {
       "link": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
-      "title": "3 Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg. Read More",
+      "title": "4 Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg. Read More",
       "date": "",
-      "id": "775cbe6d9711"
+      "id": "7b9c67fbacf1"
     },
     {
       "link": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
-      "title": "4 Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More",
+      "title": "5 Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More",
       "date": "",
-      "id": "d33d9c50ef40"
-    },
-    {
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
-      "title": "5 Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027 Read More",
-      "date": "",
-      "id": "da857fb7bb98"
+      "id": "cf2532852d13"
     }
   ],
   "FMS UPDATES": [],
